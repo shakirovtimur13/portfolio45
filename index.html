@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shakirov Timur | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <style>* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', 'Helvetica Neue', sans-serif;
+        }
+
+        body {
+            background-color: rgba(138, 149, 61, 0.697);
+            color: black;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+            border-bottom: 1px solid gainsboro;
+        }
+
+        .name-title h1 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .name-title p {
+            font-size: 16px;
+            color: dimgray;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: darkslategray;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: teal;
+        }
+
+        .main-container {
+            display: flex;
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .side-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 30%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: darkslategray;
+            margin-bottom: 15px;
+            border-bottom: 2px solid teal;
+            padding-bottom: 8px;
+        }
+
+        .card p {
+            color: dimgray;
+            line-height: 1.6;
+        }
+
+        .card ul {
+            padding-left: 20px;
+            color: dimgray;
+        }
+
+        .card li {
+            margin-bottom: 8px;
+        }
+
+        .main-content {
+            width: 70%;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 40px 0;
+            gap: 40px;
+        }
+
+        .profile-photo {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            background-color: whitesmoke;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border: 4px solid white;
+        }
+
+        .profile-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .intro-text {
+            flex: 1;
+        }
+
+        .intro-text h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .about-section h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: darkslategray;
+        }
+
+        .about-section p {
+            margin-bottom: 12px;
+            color: dimgray;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 0 20px;
+            border-top: 1px solid gainsboro;
+            margin-top: 40px;
+        }
+
+        .contact-info {
+            font-size: 16px;
+            color: dimgray;
+        }
+
+        .contact-info div {
+            margin-bottom: 10px;
+        }
+
+        .contact-info a {
+            color: teal;
+            text-decoration: none;
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info a:hover {
+            color: darkgreen;
+            text-decoration: underline;
+        }
+
+        .contact-info i {
+            margin-right: 10px;
+            font-size: 18px;
+        }
+
+        @media (max-width: 900px) {
+            .main-container {
+                flex-direction: column;
+            }
+            
+            .side-cards, .main-content {
+                width: 100%;
+            }
+            
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 0;
+            }
+            
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 20px;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0 15px;
+            }
+            
+            footer {
+                flex-direction: column;
+                text-align: center;
+            }
+        }</style>
+</head>
+<body>
+    <header>
+        <div class="name-title">
+            <h1>Шакиров Тимур</h1>
+            <p>Ученик курса Fronted 46</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="https://sensorika.uz/uploads/posts/2025-04/1743484296_shakirov-timur-ruslanovich-kopirovat.png">Sertifikat:KS</a></li>
+                <li><a href="https://www.youtube.com/@Game-88888-f">youtube</a></li>
+                <li><a href="https://www.instagram.com/_bouis_/?next=%2F">Instagram</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="main-container">
+
+        <div class="side-cards">
+            <div class="card">
+                <h3>Навыки</h3>
+                <ul>
+                    <li>HTML & CSS</li>
+                    <li>JavaScript</li>
+                    <li>Frontend разработка</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>Проекты</h3>
+                <p>Не давно сделал:</p>
+                <ul>
+                    <li>Персональный сайт-портфолио</li>
+                    <li>Сайт с напитками и ингридиенты для них</li>
+                </ul>
+            </div>
+        </div>
+        
+
+        <div class="main-content">
+            <section class="hero">
+                <div class="profile-photo">
+                    <img src="./photo_2025-08-29_20-13-59 (2).jpg" alt="Shakirov Timur">
+                </div>
+                <div class="intro-text">
+                    <h2>Shakirov Timur</h2>
+                    <div class="about-section">
+                        <h3>Немного обо Мне</h3>
+                        <p>Всем привет, меня зовут Шакиров Тимур, учусь в 8"В" классе школа №4, почти закончил курс Frontend. Закончил курс КС, планирую перейти в следующий курс Python или 3Ds max.</p>
+                        <p>Ещё люблю играть в игры, например Genshin Impact, Clash of Clans и многое другое.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+
+        <div class="side-cards">
+            <div class="card">
+                <h3>Хобби</h3>
+                <ul>
+                    <li>Программирование</li>
+                    <li>Видеоигры</li>
+                    <li>Спорт</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>Планы</h3>
+                <p>В ближайшем будущем планирую:</p>
+                <ul>
+                    <li>Завершить курс Frontend</li>
+                    <li>Изучить Python</li>
+                    <li>Освоить 3Ds Max</li>
+                    <li>Создать собственный игровой проект</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="contact-info">
+
+                <i class="fas fa-phone"></i> +998913384494
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
